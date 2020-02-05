@@ -1,0 +1,39 @@
+# Should be Scenarios
+
+## L1 Goal: optimized food planning for SOLA (summer camp)
+
+**Persona:** Lina
+
+**Steps:**
+
+1. make week plan: which dishes when?
+   * as necessary create new recipes (and required articles and units)
+   * define group sizes, e.g. 20 staff, 50 attendees
+   * browse existing recipes for inspiration
+     * e.g. by tag
+     * e.g. by ingredient
+     * e.g. by full text search
+   * create dishes from scratch or insert recipes
+9. check, possibly adjust dishes
+9. adjust number of servings
+   * either as literal number or by association to a group size
+9. compile purchase lists
+   * create purchase lists for different dates/stores
+   * distribute required ingredients on purchase lists (Coocook should offer to do that automatically)
+     * items can be removed or moved to another purchase list
+     * user can select if automatic distribution changes already distributed items, too
+   * optimize purchase list by combing items by converting units into common unit
+9. print documents
+   * week plan
+   * day plans including ingredient lists and cooking instructions (possibly all at once)
+   * purchase lists (possibly all at once)
+9. evaluation
+   * note insights from event to recipe or dish or both (not yet clear)
+     * note visible on recipe page
+     * net yet clear: what to do with notes when importing recipes to new projects
+   * adjust recipe ingredients or description for future use
+
+Goal: as few scrapings as possible
+
+**Requirements:**
+* multiple purchase lists
