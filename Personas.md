@@ -1,3 +1,5 @@
+These are fictional persons who are prototypical for common user groups of Coocook.
+
 # Lina
 
 <img src="https://p2.piqsels.com/preview/829/882/414/laboratory-analysis-diagnostics-hospital.jpg" alt="Lina" width=300>
