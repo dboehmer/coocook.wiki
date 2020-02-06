@@ -1,5 +1,8 @@
 # Lina
 
+<img src="https://p2.piqsels.com/preview/829/882/414/laboratory-analysis-diagnostics-hospital.jpg" alt="Lina" width=300>
+
+
 * Origin: Germany
 * Languages: German, English
 * Age: 30
@@ -13,6 +16,8 @@ Story:
 
 # Ute
 
+<img src="https://p0.piqsels.com/preview/1/360/870/people-elderly-grandma-grandmother.jpg" alt="Ute" width=300>
+
 * Origin: Germany
 * Languages: German
 * Age: 55
@@ -20,11 +25,14 @@ Story:
 
 Story:
 
+* experienced cook
 * has basic computer knowledge, e.g. Microsoft Word
 * volunteers to manage food for her first event
-* has access for somebody else's recipes
+* has read access for somebody else's recipes
 
 # Tyler
+
+<img src="https://p0.piqsels.com/preview/437/929/250/person-human-kitchen-room.jpg" alt="Tyler" width=300>
 
 * Origin: USA
 * Languages: English
