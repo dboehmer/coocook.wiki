@@ -37,3 +37,10 @@ Goal: as few scrapings as possible
 
 **Requirements:**
 * multiple purchase lists
+
+## T1 Tyler finds a recipe on Google
+
+* Tyler queries Google for his favorite dish or the ingredients in his fridge
+* Google links to a public recipe page
+* Tyler possibly changes the number of servings
+* Tyler prints the page or takes his phone or tablet computer to the kitchen
