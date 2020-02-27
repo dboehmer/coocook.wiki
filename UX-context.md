@@ -1,5 +1,7 @@
 # L1 Goal: optimized food planning for SOLA (summer camp)
 
+(Daniel completes this)
+
 **Persona:** Lina
 
 **Steps:**
@@ -38,6 +40,8 @@ Goal: as few scrapings as possible
 
 # U1 Ute wants to cook for lunch after church service
 
+(Chrissi completes this)
+
 User needs:
 
 * define number of servings
@@ -49,6 +53,8 @@ User needs:
 * know what to do in the kitchen while cooking
 
 # T1 Tyler needs 1 appropriate recipe and cooking instructions ASAP
+
+(Mose completes this)
 
 * Tyler queries Google for his favorite dish or the ingredients in his fridge
 * Google links to a public recipe page
