@@ -1,6 +1,4 @@
-# Should be Scenarios
-
-## L1 Goal: optimized food planning for SOLA (summer camp)
+# L1 Goal: optimized food planning for SOLA (summer camp)
 
 **Persona:** Lina
 
@@ -38,7 +36,7 @@ Goal: as few scrapings as possible
 **Requirements:**
 * multiple purchase lists
 
-## U1 Ute wants to cook for lunch after church service
+# U1 Ute wants to cook for lunch after church service
 
 User needs:
 
@@ -50,7 +48,7 @@ User needs:
 * know what to buy and how much of it
 * know what to do in the kitchen while cooking
 
-## T1 Tyler needs 1 appropriate recipe and cooking instructions ASAP
+# T1 Tyler needs 1 appropriate recipe and cooking instructions ASAP
 
 * Tyler queries Google for his favorite dish or the ingredients in his fridge
 * Google links to a public recipe page
