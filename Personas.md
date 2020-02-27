@@ -38,6 +38,7 @@ These are fictional persons who are prototypical for common user groups of Cooco
 * Profession: housewife
 * Devices: older Microsoft Windows desktop PC
 * Printer: inkjet printer
+* husband Walter
 * Shops and products:
   * has storage for traditional most common ingredients
   * knows prices by heart and buys cheaply
