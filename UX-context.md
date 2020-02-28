@@ -1,8 +1,8 @@
-# L1 Goal: optimized food planning for SOLA (summer camp)
+## UX context
+
+## L1: Lina wants an optimized food plan for SOLA (summer camp)
 
 (Daniel completes this)
-
-**Persona:** Lina
 
 **Steps:**
 
@@ -38,7 +38,7 @@ Goal: as few scrapings as possible
 **Requirements:**
 * multiple purchase lists
 
-# U1 Ute wants to cook for lunch after church service
+## U1: Ute wants to cook for lunch after church service
 
 (Chrissi completes this)
 
@@ -52,7 +52,7 @@ User needs:
 * know what to buy and how much of it
 * know what to do in the kitchen while cooking
 
-# T1 Tyler needs 1 appropriate recipe and cooking instructions ASAP
+## T1: Tyler needs 1 appropriate recipe and cooking instructions ASAP
 
 (Mose completes this)
 
