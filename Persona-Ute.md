@@ -5,7 +5,7 @@
 * Origin: Germany
 * Languages: German
 * Age: 55
-* Profession: housewife
+* Profession: housewife, didn't study
 * Devices: older Microsoft Windows desktop PC
 * Printer: inkjet printer
 * husband Walter
