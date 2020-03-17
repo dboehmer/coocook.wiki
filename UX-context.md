@@ -27,7 +27,7 @@
    * week plan
    * day plans including ingredient lists and cooking instructions (possibly all at once)
    * purchase lists (possibly all at once)
-9. evaluation
+9. evaluate the event
    * note insights from event to recipe or dish or both (not yet clear)
      * note visible on recipe page
      * net yet clear: what to do with notes when importing recipes to new projects
@@ -38,19 +38,47 @@ Goal: as few scrapings as possible
 **Requirements:**
 * multiple purchase lists
 
-## U1: Ute wants to cook for lunch after church service
-
-(Chrissi completes this)
+## U1: Ute wants to cook lunch after the service
 
 User needs + requirements:
 
-* define number of servings
-* decide what to cook
-* which special dishes necessary for people with allergies
-* budget for food
-* know how much time will be needed
-* know what to buy and how much of it
-* know what to do in the kitchen while cooking
+1.  define number of servings
+    * set the number of dishes
+    * change the number of dishes
+2.  decide what to cook
+    * offer a central repository for basic dishes (some kind of cookbook)
+    * browse all available recipes 
+    * filter recipes
+    * search for recipes
+    * create new recipes
+    * reuse recipes
+    * share recipes with other users
+3.  plan special dishes for people with allergies
+    * tag articles and recipes
+    * filter articles and recipes for allergens and other tags
+4.  calculate the price of the meal
+    * add a price to articles
+    * change the price of articles
+    * show the price of articles
+    * calculate the costs of a purchase list
+    * display the costs of a purchase list
+5.  know how much time will be needed for preparation
+    * add a time estimate to recipes
+    * change the time estimate for recipes
+6.  know what to buy and how much of it
+    * show a list of all articles that are needed and their quantity
+    * move articles to one or more purchase lists
+    * remove items from the list that don't need to be bought
+    * sort items on a purchase list (based on a property or freely)
+    * round quantities on the purchase list
+    * adjust the font size in the purchase list
+    * print the purchase list
+7.  know what to do in the kitchen while cooking
+    * add a preparation text to recipes
+    * change the preparation text of recipes
+    * add multiple recipes to a plan
+    * change the fontsize of the plan
+    * print the plan
 
 ## T1: Tyler needs 1 appropriate recipe and cooking instructions ASAP
 
