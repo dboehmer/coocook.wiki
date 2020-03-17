@@ -42,7 +42,7 @@ Goal: as few scrapings as possible
 
 (Chrissi completes this)
 
-User needs:
+User needs + requirements:
 
 * define number of servings
 * decide what to cook
