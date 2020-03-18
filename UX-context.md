@@ -87,6 +87,7 @@ User needs + requirements:
 2. Google links to a public recipe page of Coocook
 3. Tyler takes his phone or tablet computer to the kitchen
 
+
 1. wants to know if recipe is "__Healthy__" or "__Easy__ and __Fast__ to cook" because he decides which recipe to pick by these Buzzwords/Tags
     * provide tags for public recipes
 2. picks tendentially recipes which are higher ranked in Google
