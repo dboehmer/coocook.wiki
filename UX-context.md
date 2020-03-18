@@ -40,7 +40,7 @@ Goal: as few scrapings as possible
 
 ## U1: Ute wants to cook lunch after the service
 
-User needs + requirements:
+**User needs + requirements:**
 
 1.  define number of servings
     * set the number of dishes
@@ -82,12 +82,12 @@ User needs + requirements:
 
 ## T1: Tyler needs 1 appropriate recipe and cooking instructions ASAP
 
-"Tyler's Situation"
+**"Tyler's Situation"**
 - Tyler queries Google for his favorite dish or the ingredients in his fridge
 - Google links to a public recipe page of Coocook
 - Tyler takes his phone or tablet computer to the kitchen
 
-
+**User needs + requirements:**
 1. wants to know if recipe is "__Healthy__" or "__Easy__ and __Fast__ to cook" because he decides which recipe to pick by these Buzzwords/Tags
     * provide tags for public recipes
 2. picks tendentially recipes which are higher ranked in Google
