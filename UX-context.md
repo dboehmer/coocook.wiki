@@ -82,9 +82,22 @@ User needs + requirements:
 
 ## T1: Tyler needs 1 appropriate recipe and cooking instructions ASAP
 
-(Mose completes this)
+"Tyler's Situation"
+1. Tyler queries Google for his favorite dish or the ingredients in his fridge
+2. Google links to a public recipe page of Coocook
+3. Tyler takes his phone or tablet computer to the kitchen
 
-* Tyler queries Google for his favorite dish or the ingredients in his fridge
-* Google links to a public recipe page
-* Tyler possibly changes the number of servings
-* Tyler prints the page or takes his phone or tablet computer to the kitchen
+1. wants to know if recipe is "__Healthy__" or "__Easy__ and __Fast__ to cook" because he decides which recipe to pick by these Buzzwords/Tags
+    * provide tags for public recipes
+2. picks tendentially recipes which are higher ranked in Google
+    * improve SEO
+3. wants organized view on mobile
+    * responsive layout for displaying recipes
+    * section on recipe display view for recalculating values
+    * provide nice values for ingredients (not 1.578g or 159009ml) 
+    * provide step-by-step cooking instructions in responsive view
+4. wants to know what and how to cook the recipe
+    * needs to know number of servings he wants to cook
+    * provide step-by-step cooking instructions
+5. wants to give feedback about his experience with the recipe (easy cooking process? and taste)
+    * provide some sort of feedback (stars or something like this) and ranking system
