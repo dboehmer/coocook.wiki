@@ -1,6 +1,6 @@
 ## UX context
 
-## L1: Lina wants an optimized food plan for SOLA (summer camp)
+## L1: [[Lina|Persona Lina]] wants an optimized food plan for SOLA (summer camp)
 
 (Daniel completes this)
 
@@ -38,7 +38,7 @@ Goal: as few scrapings as possible
 **Requirements:**
 * multiple purchase lists
 
-## U1: Ute wants to cook lunch after the service
+## U1: [[Ute|Persona Ute]] wants to cook lunch after the service
 
 **User needs + requirements:**
 
@@ -80,7 +80,7 @@ Goal: as few scrapings as possible
     * change the fontsize of the plan
     * print the plan
 
-## T1: Tyler needs 1 appropriate recipe and cooking instructions ASAP
+## T1: [[Tyler|Persona Tyler]] needs 1 appropriate recipe and cooking instructions ASAP
 
 **"Tyler's Situation"**
 - Tyler queries Google for his favorite dish or the ingredients in his fridge
