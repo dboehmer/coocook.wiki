@@ -30,4 +30,4 @@
 * has only basic computer knowledge, e.g. Microsoft Word
 * regularly organizes church café **without Coocook**
 * now volunteers to manage food for her first middle-sized event with 100 people
-* is encouraged to use Coocook by experienced Coocook user and may their existing recipe collection
+* is encouraged to use Coocook by experienced Coocook user and may share their existing recipe collection
